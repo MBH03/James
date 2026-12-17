@@ -552,7 +552,7 @@ FAQ_ALL = [
  ("Can families and kids come along?", "Yes. Children are welcome and there is no minimum age, but we cannot take infants under 12 months because life jackets do not fit securely. We provide properly fitted life jackets, and children under 13 must wear one at all times in the boat."),
  ("What do I need to bring?", "Your Utah fishing license, warm layers or weather appropriate clothes, sunscreen, sunglasses, a hat, snacks or lunch for your group, and a cooler to take your fish home in. Bottled water and ice are on the boat. Please leave dogs at home."),
  ("Do I need a Utah fishing license?", "Yes. Each angler needs a valid Utah fishing license, which you buy yourself before the trip at wildlifelicense.utah.gov. Adult 3 day licenses are $19 for residents and $44 for non-residents, and 365 day licenses are $40 and $120, but prices can change, so please confirm on the Utah wildlife license site. Please have your license with you at the ramp."),
- ("Do you require a deposit?", "Yes. A 50% deposit is due at time of booking to secure your date. It is non-refundable but fully transferable to another date within 12 months. We accept cash, card and Zelle, and the balance is due the morning of your trip."),
+ ("Do you require a deposit?", "Yes. A 50% deposit is due at time of booking to secure your date. It is non-refundable but fully transferable to another date within 12 months. We accept cash or card, and the balance is due the morning of your trip."),
  ("What is your cancellation and weather policy?", "Cancel 3 or more days ahead for a full refund or a free reschedule. Cancellations within 3 days forfeit the deposit unless we can rebook your date. We fish in rain or shine, and if we cancel for lightning, high winds or unsafe conditions you can choose a full refund or a free reschedule."),
  ("What time do trips start and where do we meet?", "We meet you at the lake, not in town. Summer trips typically start at 7:00 AM and fall trips at 8:00 AM. We share the exact meeting location when you book. Depending on the season, we use different spots on each lake."),
  ("Can I bring a dog?", "No. Because of insurance requirements and open hooks in a small boat, we cannot accommodate dogs."),
@@ -709,7 +709,7 @@ RATES_PAGE = dict(slug="rates-and-policies", label="Rates and policies")
 RATES_QA = [
  ("How much does a guided fishing trip cost?", "Pricing is per boat, not per person. A full day is $1,050 for 1 to 2 anglers, $1,225 for 3 anglers and $1,400 for 4 anglers, which is the maximum per boat."),
  ("How long is a full day?", "Up to 6 hours of fishing time. With travel, plan for about 8 hours, depending on where you are coming from."),
- ("Do you require a deposit?", "Yes. A 50% deposit is due at time of booking to secure your date. It is non-refundable but fully transferable to another date within 12 months. We accept cash, card and Zelle, and the balance is due the morning of your trip."),
+ ("Do you require a deposit?", "Yes. A 50% deposit is due at time of booking to secure your date. It is non-refundable but fully transferable to another date within 12 months. We accept cash or card, and the balance is due the morning of your trip."),
  ("What is your cancellation and weather policy?", "Cancel 3 or more days ahead for a full refund or a free reschedule. Cancellations within 3 days forfeit the deposit unless we can rebook your date. We fish in rain or shine, and if we cancel for lightning, high winds or unsafe conditions you can choose a full refund or a free reschedule."),
  ("Is there a minimum age?", "No minimum age, and children are welcome. We cannot take infants under 12 months because life jackets do not fit securely. Children under 13 must wear a life jacket at all times in the boat."),
  ("Can I bring a dog?", "No. Because of insurance requirements and open hooks in a small boat, we cannot accommodate dogs."),
@@ -742,7 +742,7 @@ def rates_page():
 <p><a class="btn" href="https://wildlifelicense.utah.gov/hflo/main/serv1/index.html?server=serv1"><span>Buy a Utah fishing license</span><i>&rarr;</i></a></p></div></div></section>
 <section><div class="wrap two"><div>
 <h2>Deposit and payment</h2>
-<p>A 50% deposit is due at time of booking to secure your date. It is non-refundable but fully transferable to another date within 12 months. We accept cash, card and Zelle. The remaining balance is due the morning of your trip.</p>
+<p>A 50% deposit is due at time of booking to secure your date. It is non-refundable but fully transferable to another date within 12 months. We accept cash or card. The remaining balance is due the morning of your trip.</p>
 <h2>Cancellation and weather</h2>
 <p>Cancellations made 3 or more days in advance receive a full refund or a free reschedule. Cancellations within 3 days forfeit the deposit unless we are able to rebook your date.</p>
 <p>We fish in rain or shine. If we must cancel because of lightning, high winds or unsafe conditions, you can choose a full refund or a free reschedule.</p>
